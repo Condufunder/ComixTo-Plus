@@ -1,5 +1,5 @@
 {
-  "buildTime": "2026-12-25T07:00:00.000Z",
+  "buildTime": "2026-12-25T09:24:46.514Z",
   "sources": [
     {
       "id": "ComixToPlus",
@@ -8,8 +8,8 @@
       "desc": "One release per chapter, preferred groups, automatic fallback and per-series choices. Based on ComixTo by acepilot147 and AthK.",
       "website": "https://github.com/Condufunder/ComixTo-Plus",
       "contentRating": "EVERYONE",
-      "version": "1.0.0",
-      "icon": "icon.png",
+      "version": "1.0.1",
+      "icon": "icon-plus.png",
       "tags": [
         {
           "text": "English",
