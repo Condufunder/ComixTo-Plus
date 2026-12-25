@@ -1,4 +1,4 @@
-// ComixTo Plus 1.0.0 | GPL-3.0 | Modified 2026-12-25 for Condufunder
+// ComixTo Plus 1.0.1 | GPL-3.0 | Modified 2026-12-25 for Condufunder
 // Based on ComixTo 1.9.36 by acepilot147 and AthK. See LICENSE and README.md for sources.
 "use strict";
 var _Sources = (() => {
@@ -4458,9 +4458,9 @@ const prefs = createPreferences()
 return { ...prefs, menu: state => chapterMenu(App, keepAlive, prefs, state) }
   })()
   var ComixToInfo = {
-    version: "1.0.0",
+    version: "1.0.1",
     name: "ComixTo Plus",
-    icon: "icon.png",
+    icon: "icon-plus.png",
     author: "Condufunder",
     authorWebsite: "https://github.com/Condufunder/ComixTo-Plus",
     description: "One release per chapter, preferred groups, automatic fallback and per-series choices. Based on ComixTo by acepilot147 and AthK.",
