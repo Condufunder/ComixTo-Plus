@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#171528">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="One chapter per number with your preferred translation teams. An independent extension for Paperback 0.8.">
+<link rel="icon" href="./ComixToPlus/includes/icon.png">
+<title>ComixTo Plus for Paperback</title>
+<style>
+*{box-sizing:border-box}
+html{color-scheme:dark;background:#12111c;font:16px/1.48 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#faf9ff}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 12% -15%,#332859,transparent 62%);padding:clamp(24px,7vh,80px) 20px}
+main{margin:auto;max-width:500px}
+header,footer,.field,.top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{justify-content:flex-start}
+img{width:68px;height:68px}
+h1,p,h2{margin:0}
+h1{font-size:clamp(1.6rem,7vw,2rem);line-height:1.2;letter-spacing:-1px}
+header p,footer{color:#bcb7cd;font-size:.87rem}
+header p{margin-top:3px}
+.lead{margin:28px 0 20px;color:#e3deef;font-size:1.1rem;max-width:40ch}
+a{color:#c7b5ff;text-underline-offset:4px}
+.primary{display:flex;align-items:center;justify-content:center;gap:10px;background:#c2ff96;color:#162309;padding:16px;border-radius:15px;text-decoration:none;font-weight:700;font-size:1.08rem}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.primary:active{background:#afe785}
+h2{font-size:1.15rem;letter-spacing:-.3px}
+section{margin:30px 0 0}
+ol{list-style:none;counter-reset:steps;padding:0;margin:16px 0 0}
+li{counter-increment:steps;display:grid;grid-template-columns:26px 1fr;gap:12px;margin-bottom:14px;color:#d1ccde}
+li:before{content:counter(steps);font-variant-numeric:tabular-nums;font-size:.85rem;font-weight:700;display:grid;place-items:center;background:#39314f;color:#d5c6ff;width:26px;height:26px;border-radius:50%}
+strong{color:#fff}
+details{margin-top:18px;font-size:.94rem;color:#d2c9ed}
+summary{cursor:pointer}
+details p{margin:8px 0 12px}
+.field{background:#252335;border-radius:12px;padding:6px 6px 6px 12px;border:1px solid #514969}
+input{flex:1;min-width:0;width:100%;font:inherit;background:none;border:0;color:#f5f1ff}
+button{font:inherit;border-radius:8px;border:0;background:#483874;padding:10px 14px;color:white;font-weight:600;cursor:pointer}
+footer{margin-top:32px;padding-top:18px;border-top:1px solid #393449;flex-wrap:wrap}
+footer a{color:#d5ccf1}
+</style>
+</head>
+<body>
+<main>
+<header>
+<img src="./ComixToPlus/includes/icon.png" alt="">
+<div><h1>ComixTo Plus</h1><p>Paperback 0.8 · Version 1.0.0</p></div>
+</header>
+<p class="lead">See one copy of each chapter. Choose your favorite translation team and keep reading when another team takes over.</p>
+<a class="primary" href="paperback://addRepo?displayName=ComixTo%20Plus&amp;url=https%3A%2F%2Fcondufunder.github.io%2FComixTo-Plus%2F0.8"><span aria-hidden="true">＋</span> Add to Paperback</a>
+<details>
+<summary>Need the repository URL?</summary>
+<p>In Paperback, open Settings → Extensions and add this URL as a source repository.</p>
+<div class="field">
+<input readonly aria-label="Repository URL" id="url" value="https://condufunder.github.io/ComixTo-Plus/0.8">
+<button id="copy" type="button" aria-live="polite">Copy</button>
+</div>
+</details>
+<section>
+<h2>Start reading</h2>
+<ol>
+<li><span>Open <strong>Settings → Extensions</strong> in Paperback. Select the new repository and tap <strong>Get</strong> beside ComixTo Plus.</span></li>
+<li><span>Open your series, tap <strong>••• → Add Source</strong>, choose the matching ComixTo Plus title and select its tab.</span></li>
+<li><span>Open <strong>Chapter Versions → Series Preferences</strong> in the extension settings. Pick your teams, then refresh the chapters.</span></li>
+</ol>
+</section>
+<footer><span>Independent extension</span><a href="https://github.com/Condufunder/ComixTo-Plus">Source &amp; help</a></footer>
+</main>
+<script>
+const button = document.getElementById('copy')
+const input = document.getElementById('url')
+button.addEventListener('click', async () => {
+  try {
+    await navigator.clipboard.writeText(input.value)
+    button.textContent = 'Copied'
+  } catch {
+    input.focus()
+    input.select()
+    input.setSelectionRange(0, input.value.length)
+    button.textContent = 'Selected'
+  }
+  setTimeout(() => { button.textContent = 'Copy' }, 2500)
+})
+</script>
+</body>
+</html>

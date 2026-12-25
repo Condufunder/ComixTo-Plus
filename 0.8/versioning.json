@@ -1,0 +1,27 @@
+{
+  "buildTime": "2026-12-25T07:00:00.000Z",
+  "sources": [
+    {
+      "id": "ComixToPlus",
+      "name": "ComixTo Plus",
+      "author": "Condufunder",
+      "desc": "One release per chapter, preferred groups, automatic fallback and per-series choices. Based on ComixTo by acepilot147 and AthK.",
+      "website": "https://github.com/Condufunder/ComixTo-Plus",
+      "contentRating": "EVERYONE",
+      "version": "1.0.0",
+      "icon": "icon.png",
+      "tags": [
+        {
+          "text": "English",
+          "type": "info"
+        }
+      ],
+      "websiteBaseURL": "https://comix.li",
+      "intents": 53
+    }
+  ],
+  "builtWith": {
+    "toolchain": "0.8.7",
+    "types": "0.8.7"
+  }
+}
