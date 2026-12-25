@@ -1,0 +1,13 @@
+{
+  "name": "comixto-plus",
+  "description": "Chapter selection for ComixTo on Paperback 0.8",
+  "version": "1.0.0",
+  "type": "module",
+  "license": "GPL-3.0-only",
+  "private": true,
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test test/*.test.mjs"
+  }
+}
