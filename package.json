@@ -1,7 +1,7 @@
 {
   "name": "comixto-plus",
   "description": "Chapter selection for ComixTo on Paperback 0.8",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "module",
   "license": "GPL-3.0-only",
   "private": true,

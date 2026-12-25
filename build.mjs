@@ -15,10 +15,10 @@ const id = 'ComixToPlus'
 const site = 'https://github.com/Condufunder/ComixTo-Plus'
 const desc = 'One release per chapter, preferred groups, automatic fallback and per-series choices. Based on ComixTo by acepilot147 and AthK.'
 const manifest = {
-  buildTime: '2026-12-25T07:00:00.000Z',
+  buildTime: '2026-12-25T09:24:46.514Z',
   sources: [{
     id, name: 'ComixTo Plus', author: 'Condufunder', desc, website: site,
-    contentRating: 'EVERYONE', version: pkg.version, icon: 'icon.png',
+    contentRating: 'EVERYONE', version: pkg.version, icon: 'icon-plus.png',
     tags: [{text:'English', type:'info'}], websiteBaseURL: 'https://comix.li', intents:53
   }],
   builtWith: {toolchain:'0.8.7',types:'0.8.7'}
@@ -64,7 +64,7 @@ region('  var ComixToInfo = {', '    contentRating: import_types.ContentRating.'
   '  var ComixToInfo = {',
   '    version: ' + JSON.stringify(pkg.version) + ',',
   '    name: "ComixTo Plus",',
-  '    icon: "icon.png",',
+  '    icon: "icon-plus.png",',
   '    author: "Condufunder",',
   '    authorWebsite: ' + JSON.stringify(site) + ',',
   '    description: ' + JSON.stringify(desc) + ',',''

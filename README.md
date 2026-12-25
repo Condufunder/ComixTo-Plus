@@ -54,7 +54,7 @@ npm run build
 npm test
 ```
 
-The builder checks a pinned upstream digest before making narrowly scoped changes. For an offline rebuild pass a local copy of the pinned distribution to `node build.mjs /path/to/source.js`. The icon is exported from [src/icon.svg](src/icon.svg). To host the checked-in files, use GitHub Pages on the main branch at the repository root. A different GitHub account or repository name requires changing the links in the build script and the install page.
+The builder checks a pinned upstream digest before making narrowly scoped changes. For an offline rebuild pass a local copy of the pinned distribution to `node build.mjs /path/to/source.js`. Version 1.0.1 updates the [icon](0.8/ComixToPlus/includes/icon-plus.png) with the cyan X and a green plus badge, based on the [original ComixTo icon](https://github.com/acepilot147/pb-extensions/blob/db6f52604ab2d86a4c68da77aca4c67e23ccdac4/0.8/ComixTo/includes/icon.png) and the [1.0.0 book design](src/icon.svg). The chapter selection behavior is unchanged. To host the checked-in files, use GitHub Pages on the main branch at the repository root. A different GitHub account or repository name requires changing the links in the build script and the install page.
 
 ## Sources and license
 
